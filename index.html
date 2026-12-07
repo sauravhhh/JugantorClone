@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>নতুন পাঠাগার খুলল নীলগঞ্জে, বইপ্রেমীদের উচ্ছ্বাস | যুগান্তর</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--red:#B80000;--maroon:#7A0202;--ink:#333333;--black:#111111;--grey:#777777;--line:#e5e5e5;--light:#f7f7f7}
+body{font-family:'Noto Sans Bengali',sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}
+.container{max-width:1280px;margin:0 auto;padding:0 16px}
+/* ---------- top bar ---------- */
+.topbar{border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;padding:8px 0}
+.topbar-left{display:flex;align-items:center;gap:14px;color:var(--grey);font-size:14px}
+.burger{font-size:22px;line-height:1;cursor:pointer;background:none;border:none;color:#111}
+.topbar-right{display:flex;align-items:center;gap:10px}
+.btn-outline{border:1px solid #999;background:#fff;color:#111;font-family:'Noto Sans Bengali',sans-serif;font-size:14px;padding:5px 12px;border-radius:3px;cursor:pointer}
+.socials{display:flex;gap:6px}
+.soc{width:30px;height:30px;border:1px solid #bbb;border-radius:3px;display:inline-flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;background:#fff;cursor:pointer}
+.soc.fb{color:#1877F2}.soc.x{color:#000}.soc.li{color:#0A66C2}.soc.ig{color:#C13584}.soc.yt{color:#CE1B04}
+/* ---------- masthead ---------- */
+.masthead{text-align:center;padding:18px 0 10px}
+.masthead h1{font-family:'Noto Serif Bengali',serif;font-size:64px;font-weight:800;color:#111;line-height:1;letter-spacing:0}
+.masthead .tagline{font-size:13px;color:var(--grey);margin-top:4px}
+/* ---------- ad slots ---------- */
+.ad{border:1px dashed #ccc;background:var(--light);color:#999;text-align:center;font-size:13px;padding:26px 10px;margin:14px 0;letter-spacing:1px}
+.ad.leader{margin:10px 0 0}
+.ad.rect{padding:60px 10px}
+.ad.small{padding:18px 10px}
+/* ---------- sticky compact header ---------- */
+.stickybar{position:fixed;top:0;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);z-index:200;display:none;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.stickybar.show{display:block}
+.stickybar-in{max-width:1280px;margin:0 auto;padding:6px 16px;display:flex;align-items:center;justify-content:space-between}
+.stickybar .mini-logo{font-family:'Noto Serif Bengali',serif;font-size:28px;font-weight:800;color:#111}
+.stickybar .mini-nav{display:flex;gap:18px;font-size:15px}
+.stickybar .mini-icons{display:flex;gap:14px;font-size:19px;align-items:center}
+/* ---------- nav ---------- */
+.mainnav{border-top:1px solid var(--line);border-bottom:2px solid #111;background:#fff}
+.mainnav ul{list-style:none;display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap}
+.mainnav li a{display:block;padding:10px 13px;font-size:18px;color:#111;font-weight:500}
+.mainnav li a:hover{color:var(--red)}
+.mainnav li a.active{color:var(--red)}
+.mainnav .search-ic{margin-left:auto;font-size:19px;cursor:pointer;padding:10px 6px}
+/* ---------- article layout ---------- */
+.article-wrap{display:flex;gap:28px;padding:20px 0 30px;align-items:flex-start}
+.article-main{flex:1;min-width:0;max-width:900px}
+.sidebar{width:300px;flex-shrink:0}
+/* pills */
+.pills{display:flex;align-items:center;gap:10px;margin:6px 0 14px;flex-wrap:wrap}
+.pill{border:1px solid #ccc;border-radius:20px;padding:4px 14px;font-size:14px;color:#111;background:#fff}
+.pill .tag-ic{color:var(--red);margin-right:4px}
+.vdiv{width:1px;height:22px;background:#ddd}
+/* headline */
+h1.headline{font-family:'Noto Serif Bengali',serif;font-size:36px;line-height:1.35;font-weight:700;color:var(--ink);margin-bottom:8px}
+/* byline */
+.byline{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:16px}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--maroon);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Noto Serif Bengali',serif;font-size:18px;font-weight:700;flex-shrink:0}
+.byline .who{font-weight:700;font-size:16px;color:#111}
+.byline .when{font-size:14px;color:var(--grey)}
+/* main image */
+.main-img{position:relative;width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,#3a6ea5 0%,#7fb069 55%,#e9c46a 100%);border-radius:4px;overflow:hidden}
+.main-img .img-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Noto Serif Bengali',serif;font-size:26px;font-weight:700;text-shadow:0 2px 8px rgba(0,0,0,.4);text-align:center;padding:20px}
+.main-img .credit{position:absolute;right:8px;bottom:6px;font-size:12px;color:#eee;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+/* three column body */
+.body-cols{display:flex;gap:22px;margin-top:18px;align-items:flex-start}
+.left-rail{width:190px;flex-shrink:0}
+.left-rail h3{font-size:17px;color:#111;border-bottom:2px solid var(--red);padding-bottom:6px;margin-bottom:10px}
+.left-rail a{display:block;font-size:15px;line-height:1.5;padding:8px 0;border-bottom:1px solid #eee;color:#222}
+.left-rail a:hover{color:var(--red)}
+.body-col{flex:1;min-width:0}
+.follow-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.follow-row .fl-label{color:var(--red);font-weight:700;font-size:15px}
+.follow-pill{border:1px solid #bbb;border-radius:20px;padding:4px 12px;font-size:14px;background:#fff;cursor:pointer}
+.body-col p{font-family:'Noto Serif Bengali',serif;font-size:20px;line-height:32px;color:var(--ink);margin-bottom:16px;text-align:left}
+.src-link{color:#1a5fb4;font-size:16px;display:block;margin:6px 0 14px}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.tag-pill{border:1px solid #bbb;border-radius:20px;padding:4px 14px;font-size:14px}
+/* related + most read */
+.two-boxes{display:flex;gap:22px;margin-top:26px}
+.box{flex:1;border:1px solid var(--line);border-radius:4px;padding:14px}
+.box h2{font-size:19px;color:#111;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.box h2 .sq{width:10px;height:10px;background:var(--red);display:inline-block}
+.box .scroll{max-height:340px;overflow-y:auto}
+.news-item{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid #eee}
+.news-item:last-child{border-bottom:none}
+.thumb{width:96px;height:64px;flex-shrink:0;border-radius:3px;background:linear-gradient(135deg,#5b8c5a,#2f4858)}
+.thumb.t2{background:linear-gradient(135deg,#b5838d,#6d6875)}
+.thumb.t3{background:linear-gradient(135deg,#e07a5f,#3d405b)}
+.thumb.t4{background:linear-gradient(135deg,#81b29a,#3d405b)}
+.news-item h4{font-size:16px;line-height:1.45;color:#111;font-weight:600}
+.rank{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid #eee;align-items:flex-start}
+.rank:last-child{border-bottom:none}
+.rank-num{width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;flex-shrink:0}
+.rank h4{font-size:16px;line-height:1.45;color:#111;font-weight:600}
+/* ---------- sidebar ---------- */
+.tabbox{border:1px solid var(--line);border-radius:4px;overflow:hidden;margin-bottom:16px}
+.tabs{display:flex}
+.tab{flex:1;text-align:center;padding:10px;font-size:16px;font-weight:600;cursor:pointer;background:#f2f2f2;color:#111}
+.tab.active{background:var(--red);color:#fff}
+.tab-body{padding:6px 14px 10px}
+.tab-body .news-item .thumb{width:84px;height:56px}
+.tab-body .news-item h4{font-size:15px}
+.all-news{display:block;text-align:center;padding:10px;font-weight:700;color:var(--red);border-top:1px solid var(--line)}
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);background:#fff;margin-top:10px}
+.foot-top{display:flex;justify-content:space-between;gap:24px;padding:22px 0;flex-wrap:wrap}
+.foot-logo{font-family:'Noto Serif Bengali',serif;font-size:34px;font-weight:800;color:#111}
+.foot-credits{margin-top:10px;font-size:14px;line-height:1.9;color:#111}
+.foot-credits b{font-weight:700}
+.foot-right h4{font-size:16px;margin-bottom:10px}
+.foot-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.foot-links a{border:1px solid #bbb;border-radius:20px;padding:5px 14px;font-size:14px}
+.foot-links a:hover{color:var(--red);border-color:var(--red)}
+.copyright{border-top:1px solid var(--line);padding:12px 0;font-size:13px;color:var(--grey)}
+/* back to top + bottom banner */
+#toTop{position:fixed;right:18px;bottom:76px;width:44px;height:44px;background:var(--red);color:#fff;border:none;border-radius:4px;font-size:20px;cursor:pointer;z-index:300;display:none;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+#toTop.show{display:block}
+.bottom-banner{position:fixed;left:0;right:0;bottom:0;background:#111;color:#fff;text-align:center;padding:10px;font-size:14px;z-index:250}
+.bottom-banner b{color:#ffd24d}
+.demo-note{background:#fff8e1;border:1px solid #f0d48a;color:#7a5b00;font-size:13px;padding:8px 12px;border-radius:4px;margin:10px 0}
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .masthead h1{font-size:44px}
+  .article-wrap{flex-direction:column}
+  .article-main{max-width:100%}
+  .sidebar{width:100%}
+  .body-cols{flex-direction:column}
+  .left-rail{width:100%}
+  .two-boxes{flex-direction:column}
+  h1.headline{font-size:28px}
+  .mainnav ul{display:none}
+  .mainnav ul.open{display:flex;flex-direction:column;align-items:flex-start}
+  .mainnav .search-ic{display:none}
+  .topbar-right .btn-outline{display:none}
+  .stickybar .mini-nav{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- sticky compact header -->
+<div class="stickybar" id="stickyBar">
+  <div class="stickybar-in">
+    <div class="mini-logo">যুগান্তর</div>
+    <div class="mini-nav">
+      <a href="#">সর্বশেষ</a><a href="#">জাতীয়</a><a href="#">আন্তর্জাতিক</a><a href="#">খেলা</a><a href="#">বিনোদন</a>
+    </div>
+    <div class="mini-icons"><span>&#128269;</span><span>&#9776;</span></div>
+  </div>
+</div>
+
+<header>
+  <div class="container">
+    <div class="topbar">
+      <div class="topbar-in">
+        <div class="topbar-left">
+          <button class="burger" id="burgerBtn" aria-label="মেনু">&#9776;</button>
+          <span>সোমবার, ৭ ডিসেম্বর ২০২৬</span>
+        </div>
+        <div class="topbar-right">
+          <button class="btn-outline">আজকের পত্রিকা</button>
+          <button class="btn-outline">ই-পেপার</button>
+          <div class="socials">
+            <span class="soc fb">f</span><span class="soc x">X</span><span class="soc li">in</span><span class="soc ig">&#9719;</span><span class="soc yt">&#9654;</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="masthead">
+      <h1>যুগান্তর</h1>
+      <div class="tagline">সত্যের সন্ধানে, পাঠকের পাশে</div>
+    </div>
+    <div class="ad leader">Advertisement</div>
+  </div>
+</header>
+
+<nav class="mainnav">
+  <div class="container">
+    <ul id="mainMenu">
+      <li><a href="#" class="active">সর্বশেষ</a></li>
+      <li><a href="#">জাতীয়</a></li>
+      <li><a href="#">রাজনীতি</a></li>
+      <li><a href="#">অর্থনীতি</a></li>
+      <li><a href="#">আন্তর্জাতিক</a></li>
+      <li><a href="#">সারাদেশ &#9662;</a></li>
+      <li><a href="#">খেলা</a></li>
+      <li><a href="#">বিনোদন</a></li>
+      <li><a href="#">চাকরি</a></li>
+      <li><a href="#">আরও &#9662;</a></li>
+      <li class="search-ic">&#128269;</li>
+    </ul>
+  </div>
+</nav>
+
+<main class="container">
+  <div class="article-wrap">
+    <article class="article-main">
+      <div class="pills">
+        <span class="pill">সারাদেশ</span>
+        <span class="vdiv"></span>
+        <span class="pill"><span class="tag-ic">&#9873;</span>পাঠাগার</span>
+      </div>
+      <h1 class="headline">নতুন পাঠাগার খুলল নীলগঞ্জে, বইপ্রেমীদের উচ্ছ্বাস</h1>
+      <div class="demo-note">ডেমো সংবাদ — এটি একটি নমুনা প্রতিবেদন, বাস্তব কোনো ঘটনা নয়।</div>
+      <div class="ad small">Advertisement</div>
+      <div class="byline">
+        <div class="avatar">ডে</div>
+        <div>
+          <div class="who">ডেমো ডেস্ক</div>
+          <div class="when">সোমবার, ৭ ডিসেম্বর ২০২৬, সকাল ১০:৩০</div>
+        </div>
+      </div>
+      <div class="main-img">
+        <div class="img-label">নীলগঞ্জ পাঠাগার ভবন — ডেমো ছবি</div>
+        <div class="credit">সংগৃহীত</div>
+      </div>
+
+      <div class="body-cols">
+        <div class="left-rail">
+          <h3>আরও পড়ুন</h3>
+          <a href="#">নীলগঞ্জে শিশুদের জন্য নতুন খেলার মাঠ উদ্বোধন</a>
+          <a href="#">বইমেলায় এবার বাড়ছে স্থানীয় প্রকাশকদের অংশগ্রহণ</a>
+          <a href="#">গ্রামের স্কুলে বিনামূল্যে পাঠ্যবই বিতরণ শুরু</a>
+          <a href="#">নীলগঞ্জ বাজারে নতুন সবজির দোকান চালু</a>
+        </div>
+        <div class="body-col">
+          <div class="follow-row">
+            <span class="fl-label">ফলো করুন</span>
+            <span class="follow-pill">Google News</span>
+            <span class="follow-pill">WhatsApp</span>
+            <span class="follow-pill">Messenger</span>
+          </div>
+          <p>নীলগঞ্জে নতুন একটি সর্বজনীন পাঠাগারের উদ্বোধন হয়েছে। সোমবার সকালে পাঠাগার ভবনের সামনে আয়োজিত এক অনুষ্ঠানে স্থানীয় বাসিন্দা, শিক্ষক ও শিক্ষার্থীরা উপস্থিত ছিলেন। পাঠাগারটিতে প্রায় পাঁচ হাজার বই রাখা হয়েছে বলে জানিয়েছেন উদ্যোক্তারা।</p>
+          <div class="ad small">Advertisement</div>
+          <p>উদ্বোধনী অনুষ্ঠানে বক্তারা বলেন, বই পড়ার অভ্যাস গড়ে তুলতে এমন পাঠাগার গুরুত্বপূর্ণ ভূমিকা রাখবে। বিশেষ করে শিক্ষার্থীদের জন্য এখানে একটি পড়ার ঘর ও শিশুদের জন্য আলাদা একটি কোণ রাখা হয়েছে। পাঠাগারটি সপ্তাহে ছয় দিন সকাল থেকে সন্ধ্যা পর্যন্ত খোলা থাকবে।</p>
+          <p>স্থানীয় একজন শিক্ষক বলেন, এলাকায় এতদিন ভালো কোনো পাঠাগার ছিল না। শিক্ষার্থীদের অনেকেই দূরের শহরে গিয়ে বই পড়ত। এখন নিজের এলাকাতেই বই পড়ার সুযোগ পাওয়ায় সবাই খুশি।</p>
+          <div class="ad small">Advertisement</div>
+          <p>পাঠাগার কর্তৃপক্ষ জানিয়েছে, আগামী মাসে এখানে একটি বইমেলা ও গল্প বলার আসরের আয়োজন করা হবে। এ ছাড়া শিক্ষার্থীদের জন্য বিনামূল্যে সদস্যপদের ব্যবস্থা রাখা হয়েছে।</p>
+          <p>উদ্বোধনী অনুষ্ঠান শেষে উপস্থিত অতিথিরা পাঠাগারের বিভিন্ন অংশ ঘুরে দেখেন। স্থানীয় বাসিন্দারা আশা প্রকাশ করেন, নতুন এই পাঠাগার নীলগঞ্জে বই পড়ার সংস্কৃতি আরও ছড়িয়ে দেবে।</p>
+          <a class="src-link" href="#">সূত্র: ডেমো সংবাদ সংস্থা</a>
+          <div class="tag-row">
+            <span class="tag-pill">পাঠাগার</span>
+            <span class="tag-pill">নীলগঞ্জ</span>
+            <span class="tag-pill">বই</span>
+            <span class="tag-pill">শিক্ষা</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-boxes">
+        <div class="box">
+          <h2><span class="sq"></span>সম্পর্কিত খবর</h2>
+          <div class="scroll">
+            <div class="news-item"><div class="thumb"></div><h4>নীলগঞ্জে শিশুদের জন্য নতুন খেলার মাঠ উদ্বোধন</h4></div>
+            <div class="news-item"><div class="thumb t2"></div><h4>বইমেলায় এবার বাড়ছে স্থানীয় প্রকাশকদের অংশগ্রহণ</h4></div>
+            <div class="news-item"><div class="thumb t3"></div><h4>গ্রামের স্কুলে বিনামূল্যে পাঠ্যবই বিতরণ শুরু</h4></div>
+            <div class="news-item"><div class="thumb t4"></div><h4>নীলগঞ্জ বাজারে নতুন সবজির দোকান চালু</h4></div>
+            <div class="news-item"><div class="thumb t2"></div><h4>শীতের মৌসুমে বাড়ছে স্থানীয় হাটের ভিড়</h4></div>
+          </div>
+        </div>
+        <div class="box">
+          <h2><span class="sq"></span>সর্বাধিক পঠিত</h2>
+          <div class="scroll">
+            <div class="rank"><div class="rank-num">1</div><h4>নীলগঞ্জে শিশুদের জন্য নতুন খেলার মাঠ উদ্বোধন</h4></div>
+            <div class="rank"><div class="rank-num">2</div><h4>বইমেলায় এবার বাড়ছে স্থানীয় প্রকাশকদের অংশগ্রহণ</h4></div>
+            <div class="rank"><div class="rank-num">3</div><h4>গ্রামের স্কুলে বিনামূল্যে পাঠ্যবই বিতরণ শুরু</h4></div>
+            <div class="rank"><div class="rank-num">4</div><h4>শীতের মৌসুমে বাড়ছে স্থানীয় হাটের ভিড়</h4></div>
+            <div class="rank"><div class="rank-num">5</div><h4>নীলগঞ্জ বাজারে নতুন সবজির দোকান চালু</h4></div>
+            <div class="rank"><div class="rank-num">6</div><h4>নতুন সড়ক নির্মাণে বদলে যাচ্ছে গ্রামের চেহারা</h4></div>
+            <div class="rank"><div class="rank-num">7</div><h4>স্থানীয় কৃষকদের জন্য বিনামূল্যে বীজ বিতরণ</h4></div>
+            <div class="rank"><div class="rank-num">8</div><h4>নীলগঞ্জে এবার শীতের আগাম প্রস্তুতি</h4></div>
+            <div class="rank"><div class="rank-num">9</div><h4>স্কুলের বার্ষিক ক্রীড়া প্রতিযোগিতা শুরু</h4></div>
+            <div class="rank"><div class="rank-num">10</div><h4>গ্রামের তরুণদের উদ্যোগে বৃক্ষরোপণ কর্মসূচি</h4></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <aside class="sidebar">
+      <div class="ad rect">Advertisement</div>
+      <div class="tabbox">
+        <div class="tabs">
+          <div class="tab active" data-tab="latest">সর্বশেষ</div>
+          <div class="tab" data-tab="popular">সর্বাধিক পঠিত</div>
+        </div>
+        <div class="tab-body" id="tab-latest">
+          <div class="news-item"><div class="thumb"></div><h4>নীলগঞ্জে শিশুদের জন্য নতুন খেলার মাঠ উদ্বোধন</h4></div>
+          <div class="news-item"><div class="thumb t2"></div><h4>বইমেলায় এবার বাড়ছে স্থানীয় প্রকাশকদের অংশগ্রহণ</h4></div>
+          <div class="news-item"><div class="thumb t3"></div><h4>গ্রামের স্কুলে বিনামূল্যে পাঠ্যবই বিতরণ শুরু</h4></div>
+          <div class="news-item"><div class="thumb t4"></div><h4>শীতের মৌসুমে বাড়ছে স্থানীয় হাটের ভিড়</h4></div>
+          <div class="news-item"><div class="thumb"></div><h4>নতুন সড়ক নির্মাণে বদলে যাচ্ছে গ্রামের চেহারা</h4></div>
+        </div>
+        <div class="tab-body" id="tab-popular" style="display:none">
+          <div class="news-item"><div class="thumb t3"></div><h4>শীতের মৌসুমে বাড়ছে স্থানীয় হাটের ভিড়</h4></div>
+          <div class="news-item"><div class="thumb t2"></div><h4>নীলগঞ্জে শিশুদের জন্য নতুন খেলার মাঠ উদ্বোধন</h4></div>
+          <div class="news-item"><div class="thumb t4"></div><h4>গ্রামের স্কুলে বিনামূল্যে পাঠ্যবই বিতরণ শুরু</h4></div>
+          <div class="news-item"><div class="thumb"></div><h4>বইমেলায় এবার বাড়ছে স্থানীয় প্রকাশকদের অংশগ্রহণ</h4></div>
+          <div class="news-item"><div class="thumb t3"></div><h4>নীলগঞ্জ বাজারে নতুন সবজির দোকান চালু</h4></div>
+        </div>
+        <a class="all-news" href="#">সব খবর</a>
+      </div>
+      <div class="ad rect">Advertisement</div>
+      <div class="ad rect">Advertisement</div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-top">
+      <div>
+        <div class="foot-logo">যুগান্তর</div>
+        <div class="foot-credits">
+          <b>সম্পাদক ও প্রকাশক:</b> ডেমো সম্পাদক<br>
+          <b>কার্যালয়:</b> ডেমো ঠিকানা, ঢাকা, বাংলাদেশ
+        </div>
+      </div>
+      <div class="foot-right">
+        <h4>অনুসরণ করুন</h4>
+        <div class="socials">
+          <span class="soc fb">f</span><span class="soc x">X</span><span class="soc li">in</span><span class="soc ig">&#9719;</span><span class="soc yt">&#9654;</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-links">
+      <a href="#">আমাদের সম্পর্কে</a>
+      <a href="#">যোগাযোগ</a>
+      <a href="#">ব্যবহারের শর্তাবলি</a>
+      <a href="#">গোপনীয়তা নীতি</a>
+      <a href="#">বিজ্ঞাপনের হার</a>
+    </div>
+    <div class="copyright">&copy; ২০২৬ যুগান্তর (ডেমো) — সর্বস্বত্ব সংরক্ষিত। এটি একটি নমুনা পাতা।</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="উপরে যান">&#8593;</button>
+<div class="bottom-banner">ডেমো বিজ্ঞাপন ব্যানার — <b>এখানে আপনার বিজ্ঞাপন দিন</b></div>
+
+<script>
+var sticky=document.getElementById('stickyBar');
+var toTop=document.getElementById('toTop');
+window.addEventListener('scroll',function(){
+  var y=window.scrollY||document.documentElement.scrollTop;
+  sticky.classList.toggle('show',y>220);
+  toTop.classList.toggle('show',y>400);
+});
+toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+document.getElementById('burgerBtn').addEventListener('click',function(){
+  document.getElementById('mainMenu').classList.toggle('open');
+});
+var tabs=document.querySelectorAll('.tab');
+tabs.forEach(function(t){
+  t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('active');});
+    t.classList.add('active');
+    document.getElementById('tab-latest').style.display=t.dataset.tab==='latest'?'block':'none';
+    document.getElementById('tab-popular').style.display=t.dataset.tab==='popular'?'block':'none';
+  });
+});
+</script>
+</body>
+</html>
