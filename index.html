@@ -123,9 +123,19 @@ footer{border-top:1px solid var(--line);background:#fff;margin-top:10px}
 .bottom-banner{position:fixed;left:0;right:0;bottom:0;background:#111;color:#fff;text-align:center;padding:10px;font-size:14px;z-index:250}
 .bottom-banner b{color:#ffd24d}
 .demo-note{background:#fff8e1;border:1px solid #f0d48a;color:#7a5b00;font-size:13px;padding:8px 12px;border-radius:4px;margin:10px 0}
-/* ---------- responsive ---------- */
+/* ---------- mobile red header (matches real Jugantor on phones) ---------- */
+.mobile-redbar{display:none}
 @media (max-width:900px){
-  .masthead h1{font-size:44px}
+  .mobile-redbar{display:flex;align-items:center;justify-content:space-between;background:#CC0000;padding:10px 14px}
+  .mobile-redbar .mr-logo{font-family:'Noto Serif Bengali',serif;font-size:38px;font-weight:800;color:#fff;line-height:1}
+  .mobile-redbar .mr-right{display:flex;align-items:center;gap:8px}
+  .mobile-redbar .mr-epaper{border:1px solid rgba(255,255,255,.85);background:transparent;color:#fff;font-family:'Noto Sans Bengali',sans-serif;font-size:15px;padding:5px 12px;border-radius:3px;cursor:pointer}
+  .mobile-redbar .mr-search{border:1px solid rgba(255,255,255,.85);background:transparent;color:#fff;font-size:17px;width:34px;height:34px;border-radius:3px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+  .topbar,.masthead{display:none}
+  .stickybar{background:#CC0000;border-bottom:none}
+  .stickybar .mini-logo{color:#fff}
+  .stickybar .mini-icons{color:#fff}
+}
   .article-wrap{flex-direction:column}
   .article-main{max-width:100%}
   .sidebar{width:100%}
@@ -155,6 +165,13 @@ footer{border-top:1px solid var(--line);background:#fff;margin-top:10px}
 </div>
 
 <header>
+  <div class="mobile-redbar">
+    <div class="mr-logo">যুগান্তর</div>
+    <div class="mr-right">
+      <button class="mr-epaper">ই-পেপার</button>
+      <button class="mr-search" aria-label="খুঁজুন">&#128269;</button>
+    </div>
+  </div>
   <div class="container">
     <div class="topbar">
       <div class="topbar-in">
